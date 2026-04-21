@@ -1,0 +1,182 @@
+.footer {
+    background: #0b1c4d;
+    color: #fff;
+    margin-top: 80px;
+    overflow-x: hidden;
+}
+
+.cta {
+    /* background: linear-gradient(135deg, #c9a646, #a8842c); */
+    padding: 20px 8%;
+    border-bottom: 1px solid #a8842c;
+}
+
+.ctaContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.cta h2 {
+    font-size: 1.8rem;
+}
+
+.ctaBtn {
+    background: #c9a646;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.ctaBtn:hover {
+    background: #a8842c;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+    padding: 60px 8%;
+}
+
+.col h3, .col h4 {
+    margin-bottom: 15px;
+}
+
+.col p {
+    color: #ccc;
+}
+
+.contact {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    color: #c9a646;
+}
+
+.col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.col ul li {
+    margin-top: 8px;
+}
+
+.col ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.col ul li a:hover {
+    color: #c9a646;
+}
+
+.hours li:first-child span {
+  color: #d9534f; /* red for closed */
+}
+
+
+.hours li:last-child span, .hours li:nth-child(2) span {
+  color: #c9a646; /* highlight main hours */
+}
+
+
+.newsletter {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.newsletter input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+}
+
+.newsletter button {
+    background: #c9a646;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.trust {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    border-top: 1px solid #1f2f6b;
+    color: #ddd;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    border-top: 1px solid #1f2f6b;
+    font-size: 0.9rem;
+}
+
+.bottomLinks {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    .main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ctaContent {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 500px) {
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter {
+        flex-direction: column;
+    }
+
+    .newsletter input, .newsletter button {
+        width: 100%;
+    }
+
+    .trust {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}

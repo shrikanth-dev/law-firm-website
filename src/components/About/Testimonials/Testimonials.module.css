@@ -1,0 +1,59 @@
+.testimonials {
+  padding: 100px 0;
+  background: linear-gradient(to right, #0b1c4d, #1e3a8a);
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+/* HEADER */
+.header {
+  margin-bottom: 40px;
+}
+
+.tag {
+  color: #c9a646;
+  letter-spacing: 2px;
+}
+
+.header h2 span {
+  color: #c9a646;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.text {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #e2e8f0;
+}
+
+/* DOTS */
+.dots {
+  margin-top: 20px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 5px;
+  background: #94a3b8;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dots .active {
+  background: #c9a646;
+}

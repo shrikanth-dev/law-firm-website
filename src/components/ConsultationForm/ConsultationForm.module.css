@@ -1,0 +1,86 @@
+.formCard {
+  position: absolute;
+  right: 8%;
+  top: 30%;
+  transform: translateY(-50%);
+  width: 320px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.stars {
+  color: #d4af37;
+}
+
+/* Inputs */
+form input,
+form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+/* Error */
+form p {
+  color: red;
+  font-size: 0.75rem;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+/* Button */
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #d4af37;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #0b1c4d;
+  color: white;
+}
+
+/* Footer */
+.secure {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.payments {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+@media (max-width: 900px) {
+  .formCard {
+    position: static;   /* 🔥 key fix */
+    transform: none;
+    width: 100%;
+    margin-top: 20px;
+    margin-right: 20px;
+  }
+}

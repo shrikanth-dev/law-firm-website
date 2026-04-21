@@ -1,0 +1,136 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+/* DARK GRADIENT OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(11, 28, 77, 0.95) 30%,
+    rgba(11, 28, 77, 0.7) 50%,
+    rgba(11, 28, 77, 0.2) 75%,
+    transparent 100%
+  );
+  z-index: 1;
+}
+
+/* CONTENT CONTAINER */
+.container {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TEXT CONTENT */
+.content {
+  max-width: 600px;
+}
+
+.tag {
+  color: #c9a646;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.content h1 span {
+  color: #c9a646;
+}
+
+.subtext {
+  margin: 20px 0;
+  color: #cbd5e1;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.primaryBtn {
+  background: #c9a646;
+  color: black;
+  padding: 12px 22px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.secondaryBtn {
+  background: transparent;
+  border: 1px solid #fff;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* BADGE (INLINE LEFT) */
+.badge {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.badge div h3 {
+  font-size: 22px;
+  color: #c9a646;
+}
+
+.badge div p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.Badge {
+  position: absolute;
+  /* bottom: -20px; */
+  left: 20px;
+  background: #0b1c4d;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.Badge p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.Badge span {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 80px 0;
+  }
+
+  .content h1 {
+    font-size: 36px;
+  }
+
+  .badge {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

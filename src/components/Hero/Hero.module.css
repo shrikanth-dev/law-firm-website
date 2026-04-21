@@ -1,0 +1,277 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070") center/cover no-repeat;
+    color: white;
+    overflow-x: hidden;
+}
+
+.trustBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  background: rgba(11, 28, 77, 0.95);
+  border-top: 1px solid rgba(11, 28, 77, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 15px 0; /* no horizontal padding here */
+  z-index: 3;
+}
+
+.trustInner {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  padding: 0 20px; /* same as your .container */
+}
+
+/* Overlay separate */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+            to right,
+    rgba(11, 28, 77, 0.9) 40%,
+    rgba(11, 28, 77, 0.5) 70%,
+    transparent 100%
+    );
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 80px 20px 40px;
+
+    gap: 40px;
+}
+
+/* LEFT CONTENT */
+.content {
+    flex: 1;
+    max-width: 600px;
+    animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tagline {
+    color: #d4af37;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.content h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.content span {
+    color: #d4af37;
+}
+
+.content p {
+    margin: 20px 0;
+    font-size: 1.1rem;
+    color: #e0e0e0;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.primary {
+    background: linear-gradient(135deg, #d4af37, #b8962e);
+    border-radius: 8px;
+    /* background: #d4af37; */
+    border: none;
+    padding: 14px 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary:hover {
+    transform: translateY(-3px) scale(1.03);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid white;
+    padding: 14px 28px;
+    color: white;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.statItem {
+    border-left: 2px solid rgba(255,255,255,0.2);
+    padding-left: 15px;
+}
+
+.statItem h3 {
+    font-size: 1.6rem;
+    color: #d4af37;
+}
+
+/* RIGHT IMAGE */
+.glassCard {
+    position: relative;
+    padding: 15px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.glassCard img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+    display: block;
+}
+
+.imagePlaceholder {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    animation: fadeRight 1s ease forwards;
+}
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.imagePlaceholder img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+.floatingBadge {
+    position: absolute;
+    bottom: -15px;
+    left: -20px;
+
+    background: #d4af37;
+    color: black;
+    font-weight: bold;
+
+    padding: 10px 15px;
+    border-radius: 10px;
+
+    font-size: 0.9rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+@media (max-width: 1024px) {
+    .container {
+        gap: 20px;
+    }
+
+    .imagePlaceholder img {
+        max-width: 380px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .glassCard{
+        padding: 10px;
+    }
+
+    .floatingBadge {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -10px;
+    }
+
+    .container {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 20px 50px;
+    }
+
+    .content {
+        max-width: 100%;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+
+    .imagePlaceholder {
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .imagePlaceholder img {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin-bottom: 60px;
+    }
+    .content h1 {
+        font-size: 1.8rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .primary,
+    .secondary {
+        width: 100%;
+    }
+}

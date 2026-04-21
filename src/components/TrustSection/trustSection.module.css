@@ -1,0 +1,312 @@
+.trust {
+    padding: 40px 8%;
+    background: #f8f8f8;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.left {
+    flex: 1;
+}
+
+.left h2 {
+    font-size: 2.5rem;
+    color: #0b1c4d;
+    margin-bottom: 15px;
+}
+
+.left p {
+    color: #666;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+/* .stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.statItem h3 {
+    font-size: 1.8rem;
+    color: #d4af37;
+}
+
+.statItem p {
+    font-size: 0.9rem;
+    color: #555;
+} */
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.statItem {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.statItem:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 10%;
+  height: 80%;
+  width: 1px;
+  background: #ddd;
+}
+
+.statItem h3 {
+  font-size: 2rem;
+  color: #d4af37;
+  margin-bottom: 5px;
+}
+
+.statItem p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+
+/* .badges {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #333;
+    font-size: 0.9rem;
+} */
+
+.badges {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center;
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  flex-wrap: wrap;
+}
+
+.badges span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.right {
+    flex: 1;
+    position: relative;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* .card {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 250px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card span {
+    font-size: 0.8rem;
+    color: #777;
+} */
+
+.right img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        position: static;
+        margin-top: 20px;
+    }
+}
+
+
+.section {
+  padding: 40px 8%;
+  background: linear-gradient(to bottom, #ffffff, #f4f4f4)
+  /* #f9f9f9; */
+}
+
+.container {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+/* LEFT */
+.left {
+  flex: 1;
+  text-align: center;
+}
+
+.left h2 {
+  font-size: 2.5rem;
+  color: #0b1c4d;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.left h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 2px;
+  background: #d4af37;
+  margin: 10px auto;
+}
+
+.left p {
+  color: #666;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+/* FEATURES INLINE */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.featureItem {
+  position: relative;
+  padding: 0 25px;
+}
+
+.featureItem:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 10%;
+  height: 80%;
+  width: 1px;
+  background: #ddd;
+}
+
+.features div {
+  text-align: center;
+  max-width: 200px;
+}
+
+.features h4 {
+  font-size: 1rem;
+  margin-top: 10px;
+  color: #0b1c4d;
+}
+
+.features p {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.icon {
+  font-size: 1.8rem;
+  color: #d4af37;
+}
+
+/* RIGHT */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* TESTIMONIAL CARD */
+.testimonialCard {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 420px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.google {
+  font-weight: 600;
+  color: #555;
+}
+
+.stars {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.testimonialCard p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.testimonialCard span {
+  font-size: 0.8rem;
+  color: #777;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.testimonialCard hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+}

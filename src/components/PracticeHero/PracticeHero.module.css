@@ -1,0 +1,36 @@
+.hero {
+    position: relative;
+    height: 70vh;
+    background: url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    color: white;   
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 25, 47, 0.7);
+}
+
+.content {
+    position: relative;
+    max-width: 600px;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+h1 {
+    font-size: 56px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-style: 18px;
+    color: #d1d5db;
+}

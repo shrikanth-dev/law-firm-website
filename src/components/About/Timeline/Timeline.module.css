@@ -1,0 +1,124 @@
+.timeline {
+  padding: 100px 0;
+  background: #ffffff;
+  position: relative;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  position: relative;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tag {
+  color: #c9a646;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.header h2 {
+  font-size: 36px;
+}
+
+.header h2 span {
+  color: #0b1c4d;
+}
+
+/* CENTER LINE */
+.line {
+  position: absolute;
+  top: 120px;
+  left: 50%;
+  width: 4px;
+  height: calc(100% - 120px);
+  background: #e2e8f0;
+  transform: translateX(-50%);
+}
+
+/* ITEMS */
+.timelineItems {
+  position: relative;
+}
+
+/* EACH ITEM */
+.item {
+  width: 50%;
+  padding: 20px 40px;
+  position: relative;
+}
+
+/* LEFT */
+.left {
+  left: -80px;
+  /* 0; */
+  text-align: right;
+}
+
+/* RIGHT */
+.right {
+  left: 50%;
+}
+
+/* CONTENT CARD */
+.content {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+}
+
+/* YEAR */
+.year {
+  font-weight: bold;
+  color: #c9a646;
+}
+
+/* DOT */
+.item::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  width: 14px;
+  height: 14px;
+  background: #0b1c4d;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* DOT POSITION */
+.left::before {
+  right: -7px;
+}
+
+.right::before {
+  left: -7px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .line {
+    left: 20px;
+  }
+
+  .item {
+    width: 100%;
+    padding-left: 60px;
+    text-align: left;
+  }
+
+  .right {
+    left: 0;
+  }
+
+  .left::before,
+  .right::before {
+    left: 20px;
+  }
+}

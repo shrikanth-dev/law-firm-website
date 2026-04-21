@@ -1,0 +1,161 @@
+.services {
+    padding: 80px 8%;
+    background: #f9f9f9;
+    text-align: center;
+    position: relative;
+}
+
+.header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #0b1c4d;
+}
+
+.header p {
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* .learnMoreBtn {
+    font-size: 0.95rem;
+    color: #fff;
+    background-color: #0b1c4d;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+} */
+
+.learnMoreBtn {
+  font-size: 0.95rem;
+  color: #fff;
+  background-color: #0b1c4d;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.learnMoreBtn:hover {
+  background-color: #d4af37;
+  color: #0b1c4d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.learnMoreBtn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Subtle shine animation */
+.learnMoreBtn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.4),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+.learnMoreBtn:hover::before {
+  left: 100%;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    border: 1px olid #eee;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #0b1c4d;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* CTA */
+/* .cta {
+    margin-top: 40px;
+}
+
+.cta button {
+    background: #d4af37;
+    border: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    cursor: pointer;
+} */
+
+.cta button {
+  background: #d4af37;
+  margin-top: 50px;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.cta button:hover {
+  background: #0b1c4d;
+  color: #d4af37;;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Active */
+.cta button:active {
+  transform: translateY(0);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

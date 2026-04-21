@@ -1,0 +1,78 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 90%;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;
+    transition: 0.3s ease;
+    background: transparent;
+    background: #0b1c4d;
+    color: white;
+}
+
+/*Scroll effect */
+.scrolled {
+    background: #0b1c4d;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* logo */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Nav links */
+.navLinks {
+    display: flex;
+    gap: 25px;
+}
+
+.navLink {
+    text-decoration: none;
+    color: white;
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+
+.navLink:hover {
+    color: #d4af37;
+}
+
+.activeLink {
+    color: #d4af37;
+
+    border-bottom: 2px solid #d4af37;
+}
+
+.menuIcon {
+    display: none;
+}
+@media (max-width: 768px) {
+  .navLinks {
+    position: absolute;
+    top: 70px;
+    right: -100%; /* hidden by default */
+    flex-direction: column;
+    background: #0b1c4d;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    transition: 0.3s ease;
+  }
+
+  /* When menu is open */
+  .navLinks.active {
+    right: 0;
+  }
+
+  /* Show hamburger */
+  .menuIcon {
+    display: block;
+    font-size: 1.8rem;
+    cursor: pointer;
+  }
+}
